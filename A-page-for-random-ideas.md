@@ -1,7 +1,3 @@
-Welcome to the Luupeli wiki!
-
-Let's get started with a REALLY bare-bones version of the wiki.
-
 A list of blue sky ideas we've had so far:
 
 - A multiplayer mode where each player takes turns to recreate a skeleton out of unidentified bones. The basic concept could be similar to classic "Hangman".
