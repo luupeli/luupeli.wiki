@@ -8,7 +8,7 @@ Our primary goal is to offer Luupeli as a teaching tool for the dog's anatomy. T
 
 The game's visualization would be primarily be based in photography and anatomical diagrams provided by the client. We might make use of a 3D skeleton model, should a suitable one be available for this project.
 
-# Some key concepts
+# Some key features
 
 - Luupeli's primary unit of teaching is a bone.
 - Some bones are more relevant than others. The client can offer us some more insight on thi.
@@ -19,11 +19,11 @@ The game's visualization would be primarily be based in photography and anatomic
 - It's vital that the player learns the Latin names of the bones. That's the absolute main purpose of Luupeli.
 - The game will have different difficulty levels.
 - In regards of a single bone, the diffuculty level might be affected by:
--- The distinct features of the bone
--- The bone's visual similarity to other bones
--- The complexity of the bone structure the bone is part of
--- The quality , lighting and/or angle of the photo
--- The linquistic complexity of the bone's name
+* - The distinct features of the bone
+* - The bone's visual similarity to other bones
+* - The complexity of the bone structure the bone is part of
+* - The quality , lighting and/or angle of the photo
+* - The linquistic complexity of the bone's name
 - The more difficult tbe bone, the more points the user should receive for a correct answer.
 - Incorrect - but close enough - answers should provide some points as well.
 - The player should be offered a chance to retry and correct an incorrect answer (but perhaps only once).
