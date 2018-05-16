@@ -1,0 +1,29 @@
+# About
+
+Luupeli is a serious game with a purpose of teaching the user about animal anatomy, especially bones and their Latin names. The game will consist of multiple-choice questionnaires, free-form answer questionnaires and a singleplayer/multiplayer game mode, where the user's knowledge of animal anatomy can be applied in a more engaging manner. 
+
+The exact nature and scope of the game mode is still open for debate.
+
+Our primary goal is to offer Luupeli as a teaching tool for the dog's anatomy. The client does hope, though, that anatomies of the cat, the cow and the horse would also be offered.
+
+The game's visualization would be primarily be based in photography and anatomical diagrams provided by the client. We might make use of a 3D skeleton model, should a suitable one be available for this project.
+
+# Some key concepts
+
+- Luupeli's primary unit of teaching is a bone.
+- Some bones are more relevant than others. The client can offer us some more insight on thi.
+- A bone can be a part of a larger bone structure consisting of other interconnecting bones.
+- A bone can also have specific sub-features ("details"), some of which are more important than others.
+- The player should be able to name the bone in Latin (perhaps in Finnish as well?)
+- The naming can be done as a multiple-choice questionnaire (easier) or as a free-form answer (more difficult).
+- It's vital that the player learns the Latin names of the bones. That's the absolute main purpose of Luupeli.
+- The game will have different difficulty levels.
+- In regards of a single bone, the diffuculty level might be affected by:
+-- The distinct features of the bone
+-- The bone's visual similarity to other bones
+-- The complexity of the bone structure the bone is part of
+-- The quality , lighting and/or angle of the photo
+-- The linquistic complexity of the bone's name
+- The more difficult tbe bone, the more points the user should receive for a correct answer.
+- Incorrect - but close enough - answers should provide some points as well.
+- The player should be offered a chance to retry and correct an incorrect answer (but perhaps only once).
