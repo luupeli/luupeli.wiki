@@ -7,9 +7,7 @@ Luupeli
 
 Asiakastapaaminen
 
-(asiakkaan nimi oli)
-
-Onko Tiina Pessa?
+Tiina Pessa
 
 tiina.pessa-morikawa@helsinki.fi
 
