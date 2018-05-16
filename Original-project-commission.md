@@ -41,7 +41,8 @@ Mahdollisuus täydentää kuva/tehtäväpankkeja jälkeenpäin olisi hyödyksi
 ### Toteustusympäristö / Implementation environment:
 
 Avoin, mutta pitää periaatteessa olla sellainen, että soveltuu käytettäväksi Helsingin yliopistossa
-Erityisvaatimukset / Requirements for participants :
+
+### Erityisvaatimukset / Requirements for participants :
 
 Kiinnostus pelien kehittelyyn oppimisen näkökulmasta on eduksi.
 
