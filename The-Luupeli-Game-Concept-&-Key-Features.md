@@ -20,6 +20,14 @@ The team members who participated in this project are, in alphabetical order, He
 
 The customer for this software project was Tiina Pessa-Morikawa of Faculty of Veterinary Medicine, University of Helsinki. The customer provided the development team with a rough guideline for the game. The development team met with the client every two weeks, with a rotating member of the development team acting as a product owner on the client's behalf.
 
+### Live testing
+
+For the final full sprint (sprint 7) our client organized a group of Veterinary Medicine faculty members to participate in a live test of the then-production build of Luupeli. The client was provided with a link to Google Form, via which the live testers could file direct feedback to the development team. About a dozen separate filings were received, which provided the development team solid information about bugs and other strange behaviours within the game. The development team spent the final days of the project solving the problems the live testers had uncovered.
+
+
+***
+
+
 # The Concept
 
 Luupeli is a serious game with a purpose of teaching the user about animal anatomy, specifically the bones and the Latin names of the bones. The game features two main game modes, a Writing Game, where the user types in the Latin names, and a Multiple Choice Game, where the user tries to select the correct answer from the choices offered.
@@ -74,6 +82,3 @@ Internally the game features 21 tiers of player rankings. The player isn't direc
 *) Tiers 1 and 2 only have requirements for either the total score or the number of games.
 **) The dan ranks and Luusensei have no requirements regarding the number of games played.
 
-## Live testing
-
-For the final full sprint (sprint 7) our client organized a group of Veterinary Medicine faculty members to participate in a live test of the then-production build of Luupeli. The client was provided with a link to Google Form, via which the live testers could file direct feedback to the development team. About a dozen separate filings were received, which provided the development team solid information about bugs and other strange behaviours within the game. The development team spent the final days of the project solving the problems the live testers had uncovered.
