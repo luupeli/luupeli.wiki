@@ -43,6 +43,7 @@ While Luupeli has a serious purpose in facilitating learning  for first year vet
 
 Internally the game features 21 tiers of player rankings. The player isn't directly shown the numerical tier he/she is in, rather than just the rank's name. The following table lists the ranks and their requirements:
 
+
 |Tier|Rank|Total Score Req'd|Total Games Req'd|
 |---------|-----------------|-----------------|
 |0|Luuneofyytti|0|
@@ -69,6 +70,3 @@ Internally the game features 21 tiers of player rankings. The player isn't direc
 
 *) Tiers 1 and 2 only have requirements for either the total score or the number of games.
 **) The dan ranks and Luusensei have no requirements regarding the number of games played.
-
-*) Tiers 1 and 2 only have requirements for either the total score or the number of games.
-**) The 'dan' ranks and 'Luusensei' have no requirements regarding the number of games played.
