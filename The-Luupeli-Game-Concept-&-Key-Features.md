@@ -44,27 +44,27 @@ While Luupeli has a serious purpose in facilitating learning  for first year vet
 Internally the game features 21 tiers of player rankings. The player isn't directly shown the numerical tier he/she is in, rather than just the rank's name. The following table lists the ranks and their requirements:
 
 `Tier	Rank				Total Score Req'd	Total Games Req'd
-`0		Luuneofyytti		0					0
-`1		Luunoviisi			12 500				2*
-`2		Luuoppilas			25 000				4*
-`3		Luukisälli			60 000				6
-`4		Luuntuntija			125 000				8
-`5		Luuammattilainen	250 000				10
-`6		Luuartisaani		450 000				12
-`7		Luupätijä			750 000				15
-`8		Luuekspertti		1 250 000			18
-`9		Luumestari			2 500 000			22
-`10		Luumestari, 2. dan	5 000 000			**
-`11		Luumestari, 3. dan	7 500 000			**
-`12		Luumestari, 4. dan	10 000 000			**
-`13		Luumestari, 5. dan	12 500 000			**
-`14		Luumestari, 6. dan	15 000 000			**
-`15		Luumestari, 7. dan	17 500 000			**
-`16		Luumestari, 8. dan	20 000 000			**
-`17		Luumestari, 9. dan	22 500 000			**
-`18		Luumestari, 10.dan	25 000 000			**
-`19		Luumestari, 11.dan	27 500 000			**
-`20		Luusensei			30 000 000			**`
+0		Luuneofyytti		0					0
+1		Luunoviisi			12 500				2*
+2		Luuoppilas			25 000				4*
+3		Luukisälli			60 000				6
+4		Luuntuntija			125 000				8
+5		Luuammattilainen	250 000				10
+6		Luuartisaani		450 000				12
+7		Luupätijä			750 000				15
+8		Luuekspertti		1 250 000			18
+9		Luumestari			2 500 000			22
+10		Luumestari, 2. dan	5 000 000			**
+11		Luumestari, 3. dan	7 500 000			**
+12		Luumestari, 4. dan	10 000 000			**
+13		Luumestari, 5. dan	12 500 000			**
+14		Luumestari, 6. dan	15 000 000			**
+15		Luumestari, 7. dan	17 500 000			**
+16		Luumestari, 8. dan	20 000 000			**
+17		Luumestari, 9. dan	22 500 000			**
+18		Luumestari, 10.dan	25 000 000			**
+19		Luumestari, 11.dan	27 500 000			**
+20		Luusensei			30 000 000			**`
 
 *) Tiers 1 and 2 only have requirements for either the total score or the number of games.
 **) The 'dan' ranks and 'Luusensei' have no requirements regarding the number of games played.
