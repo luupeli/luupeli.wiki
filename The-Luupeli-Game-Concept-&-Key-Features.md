@@ -26,25 +26,45 @@ Luupeli's database contains more than 200 bones with images (featuring both phot
 
 While Luupeli has a serious purpose in facilitating learning  for first year veterinary students, great effort has been made to ensure that the end-user experience feels as game-like as possible. Luupeli features splashy animated graphics, music from Freesound.org, three engaging difficulty levels and a simplified game-like user interface. All the player actions are scored and should the player register an account, he or she can eventually unlock rewards such as ranks and new visual themes (or 'skins') for the game's user interface. The player can also rank his or hers progress against other players on the leaderboard.
 
-# 
-
-
 ## Some key features
 
-- Luupeli's primary unit of teaching is a bone.
-- Some bones are more relevant than others. The client can offer us some more insight on thi.
-- A bone can be a part of a larger bone structure consisting of other interconnecting bones.
-- A bone can also have specific sub-features ("details"), some of which are more important than others.
-- The player should be able to name the bone in Latin (perhaps in Finnish as well?)
-- The naming can be done as a multiple-choice questionnaire (easier) or as a free-form answer (more difficult).
-- It's vital that the player learns the Latin names of the bones. That's the absolute main purpose of Luupeli.
-- The game will have different difficulty levels.
-- In regards of a single bone, the diffuculty level might be affected by:
-  * The distinct features of the bone
-  * The bone's visual similarity to other bones
-  * The complexity of the bone structure the bone is part of
-  * The quality , lighting and/or angle of the photo
-  * The linquistic complexity of the bone's name
-- The more difficult tbe bone, the more points the user should receive for a correct answer.
-- Incorrect - but close enough - answers should provide some points as well.
-- The player should be offered a chance to retry and correct an incorrect answer (but perhaps only once).
+- The home page welcomes the player with a fancy text scroller, featuring high scores, game credits and cheeky 'hidden' messages from developers. While there's a repeating cycle within the scroller, the most in-depth hidden messages will be shown only after several minutes of engagement.
+- The player can register an account. A login is required for persistent player progression (for the rewards).
+- Luupeli can technically feature any number of animals, any number of bones and any number of images per bone. Each image can be given a difficulty level (which would affect it's scoring), though this feature hasn't been made use as of yet.
+- The bones in the database have several optional data fields such as alternative name and handedness (left/right). As of this moment, these additional data fields have no noticeable gameplay purpose.
+- Prior to each game the player has the option to modify game settings such as the animals being quizzed (the dog, the cat, the horse, the bovine), the body parts being quizzed (head, torso, front legs, hind legs), the game length (from a set of 5 questions and up) and the general difficulty level (with 'LUU-5' being the hardest). 
+- It should be noted, that the difficulty levels haven't been properly implemented into the Multi Choice Games. However, with the Writing Game, there's a noticeable difference between the difficulty levels. For example, on the easiest level, the player is gradually hinted about the correct Latin spelling. On the medium difficulty level, the player is shown the Finnish language name of the bone, though no hints for the Latin spelling. On the hardest level (LUU-5) no hints are shown and the player score is strongly penalized for giving wrong answers. The hardest difficulty level also displays an animal selection prompt under the bone image. Should the player type in the Latin name correctly AND pick the correct animal represented in the bone image, he/she will receive a major score bonus. Selecting the wrong animal is penalized, though typing in the correct Latin name is still accepted as worthy of some points.
+- Generally speaking, Luupeli's scoring system strongly rewards players who can type in the answer quickly. Consequent correct answers will generate a multiplier bonus. The biggest score multipliers are generated in the hardest difficulty level, while on the easiest difficulty level the score multiplier is capped. Due to the multiplier system alone, the potential for high scores strongly correlates with the chosen difficulty level.
+- After each game the player will be shown a game over screen which gives a general run-down on which bones were answered correctly and which bones were answered incorrectly.
+- The TOP player can also view their progress on the high score leaderboard accessible from the game's main page. In the main page the player can also access his/hers private profile page, featuring information on the player's current rank, the current total score, the current total games and the current best scoring answers.
+- Each player with an account is given a skill-based rank. This rank is based on the cumulative player score (from all played games) and the number of games played. Currently the game features ten different visual themes, of which eight are tied to unlocking new player ranks. After the last visual theme has been unlocked, the ranks only have a prestige purpose. The rankings are listed in more detail below this segment. Anonymous players (players without an account) are not ranked and can't earn any visual theme rewards.
+
+## The player ranks
+
+Internally the game features 21 tiers of player rankings. The player isn't directly shown the numerical tier he/she is in, rather than just the rank's name. The following table lists the ranks and their requirements:
+
+`Tier	Rank				Total Score Req'd	Total Games Req'd`
+`0		Luuneofyytti		0					0`
+`1		Luunoviisi			12 500				2*`
+`2		Luuoppilas			25 000				4*`
+`3		Luukisälli			60 000				6`
+`4		Luuntuntija			125 000				8`
+`5		Luuammattilainen	250 000				10`
+`6		Luuartisaani		450 000				12`
+`7		Luupätijä			750 000				15`
+`8		Luuekspertti		1 250 000			18`
+`9		Luumestari			2 500 000			22`
+`10		Luumestari, 2. dan	5 000 000			**`
+`11		Luumestari, 3. dan	7 500 000			**`
+`12		Luumestari, 4. dan	10 000 000			**`
+`13		Luumestari, 5. dan	12 500 000			**`
+`14		Luumestari, 6. dan	15 000 000			**`
+`15		Luumestari, 7. dan	17 500 000			**`
+`16		Luumestari, 8. dan	20 000 000			**`
+`17		Luumestari, 9. dan	22 500 000			**`
+`18		Luumestari, 10.dan	25 000 000			**`
+`19		Luumestari, 11.dan	27 500 000			**`
+`20		Luusensei			30 000 000			**`
+
+*) Tiers 1 and 2 only have requirements for either the total score or the number of games.
+**) The 'dan' ranks and 'Luusensei' have no requirements regarding the number of games played.
