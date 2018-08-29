@@ -1,4 +1,8 @@
-# About
+# About this document
+
+This document is based on the game ideas pitched to our customer during our first group meeting. Some of the ideas stuck, others got altered and the rest, such as the multiplayer plans, simply got cut.
+
+## The Concept
 
 Luupeli is a serious game with a purpose of teaching the user about animal anatomy, especially bones and their Latin names. The game will consist of multiple-choice questionnaires, free-form answer questionnaires and a singleplayer/multiplayer game mode, where the user's knowledge of animal anatomy can be applied in a more engaging manner. 
 
