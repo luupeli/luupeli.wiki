@@ -51,6 +51,14 @@ While Luupeli has a serious purpose in facilitating learning  for first year vet
 - The TOP player can also view their progress on the high score leaderboard accessible from the game's main page. In the main page the player can also access his/hers private profile page, featuring information on the player's current rank, the current total score, the current total games and the current best scoring answers.
 - Each player with an account is given a skill-based rank. This rank is based on the cumulative player score (from all played games) and the number of games played. Currently the game features ten different visual themes, of which eight are tied to unlocking new player ranks. After the last visual theme has been unlocked, the ranks only have a prestige purpose. The rankings are listed in more detail below this segment. Anonymous players (players without an account) are not ranked and can't earn any visual theme rewards.
 
+## Parsing the correct answers
+
+While the goal of the player is to type in the Latin names 100 % correctly, the Writing Game mode actually gives some leeway with the players' answers. Internally the game evaluates each input with a weighed 'correctness', basically the similarity of strings (the player input vs the Latin name stored in the database). This allows for slight typos to register as an almost correct answer. There is a score penalty attached to an almost correct answer.
+
+The parser also tries to give some extra leeway with two part Latin names ('Fibula & Tibia') with the separator being disregarded in cases such as 'Fibula & Tibia'.
+
+Generally speaking, the parser would be an area that could use additional development, as currently the correctness of the answer is measured in a rather strict and non-human language oriented way (each letter is valued the same, spaces are valued the same as letters, etc.)
+
 ## The player ranks
 
 Internally the game features 21 tiers of player rankings. The player isn't directly shown the numerical tier he/she is in, rather than just the rank's name. The following table lists the ranks and their requirements:
