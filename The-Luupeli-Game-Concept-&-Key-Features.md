@@ -1,4 +1,4 @@
-![](https://github.com/luupeli/luupeli/docs/images/luupeli-hotpink-logo.png)
+![](https://github.com/luupeli/luupeli/blob/master/docs/images/luupeli-hotpink-logo.png)
 
 ### About this document
 
