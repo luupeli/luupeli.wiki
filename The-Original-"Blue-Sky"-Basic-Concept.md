@@ -1,6 +1,6 @@
 # About this document
 
-This document is based on the game ideas pitched to our customer during our first group meeting. Some of the ideas stuck, others got altered and the rest, such as the multiplayer plans, simply got cut.
+This document is based on the game ideas pitched to our customer during our first group meeting (early May 2018). Some of the ideas stuck, others got altered and the rest, such as the multiplayer plans, simply got cut.
 
 ## The Concept
 
