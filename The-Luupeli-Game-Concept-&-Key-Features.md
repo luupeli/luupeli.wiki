@@ -1,5 +1,7 @@
 ![](https://github.com/luupeli/luupeli/blob/master/docs/images/luupeli-hotpink-logo.png)
 
+***
+
 ### About this document
 
 This document describes the actual final implementation of LUUPELI.
