@@ -1,4 +1,4 @@
-# Retrospective Summaries
+# Retrospectives
 
 Sprint 0 retro was done by writing the case at hand to a piece of post-it note, which was then categorized into "**start**", "**stop**", "**continue**" and "**improve**", and finally voted by counting tallies to the note. However, after the first retro we started to write to the whiteboard and vote with the post-it notes.
 
