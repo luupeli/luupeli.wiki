@@ -2,6 +2,8 @@
 
 ![](https://github.com/luupeli/luupeli/blob/master/docs/images/luupeli-home.png)
 
+# Luupeli is deployed at [luupeli.herokuapp.com](http://luupeli.herokuapp.com)
+
 Documents of interest:
 
 - [Product Backlog in Google Drive](https://docs.google.com/spreadsheets/d/1b66WPYF05FefrFPH069sPz5Ew2VdkUd1fpNZGQjryEQ/edit?usp=sharing) (external link)
