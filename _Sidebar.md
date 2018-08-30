@@ -1,3 +1,5 @@
+### [Home](https://github.com/luupeli/luupeli/wiki)
+
 ### The project
 
 * [Product Backlog in Google Drive](https://docs.google.com/spreadsheets/d/1b66WPYF05FefrFPH069sPz5Ew2VdkUd1fpNZGQjryEQ/edit?usp=sharing)
