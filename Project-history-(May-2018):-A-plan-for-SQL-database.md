@@ -2,7 +2,7 @@ The development team originally planned to deploy a standard SQL database (possi
 
 Here you can see the database model and the preliminary create tables for what was planned during late May 2018. While none of this work was directly used in the project, the actually deployed MongoDB tables are actually quite closely based on the original SQL plan.
 
-![](https://github.com/luupeli/luupeli/blob/master/doc/images/erdplus-diagram__1_.png)
+![](https://github.com/luupeli/luupeli/blob/master/docs/images/erdplus-diagram__1_.png)
 
 `CREATE TABLE User
 (
