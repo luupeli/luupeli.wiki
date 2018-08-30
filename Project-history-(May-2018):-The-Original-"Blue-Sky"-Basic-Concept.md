@@ -42,3 +42,9 @@ The game's visualization would be primarily be based in photography and anatomic
 - The UI should as simple as possible and only show buttons which are relevant regarding to the user status (a guest, logged in, game-in-progress etc).
 - The game should probably feature some sort of achievements (identified a "rare" bone, earned a perfect score on each difficulty level etc.)
 - It would probably be a good idea to do some research on the viability of libraries which could streamline the SQL queries. A good lib candidate already found?
+
+## User Interface Simulation
+
+On May 21st 2018 the devteam ran a whiteboard user interface simulation. While at that point we could only make educated guesses about the final scope of the game - and therefore the game's user interface needs - the simulation did end up having surprisingly noticeable influence on the final product.
+
+![](https://github.com/luupeli/luupeli/blob/master/docs/images/ui_simulation.jpg)
