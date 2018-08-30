@@ -4,7 +4,7 @@ Here you can see the database model and the preliminary create tables for what w
 
 ![](https://github.com/luupeli/luupeli/blob/master/docs/images/erdplus-diagram__1_.png)
 
-> CREATE TABLE User
+``CREATE TABLE User
 (
   userid INT NOT NULL,
   username VARCHAR(40) NOT NULL,
@@ -161,4 +161,4 @@ CREATE TABLE UserAchievement
   PRIMARY KEY (userachievementid),
   FOREIGN KEY (achievementid) REFERENCES Achievement(achievementid),
   FOREIGN KEY (userid) REFERENCES User(userid)
-);`
+);
