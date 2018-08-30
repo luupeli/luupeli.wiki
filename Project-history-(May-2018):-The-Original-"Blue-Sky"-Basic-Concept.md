@@ -49,3 +49,7 @@ On May 21st 2018 the devteam ran a whiteboard user interface simulation. While a
 
 ![](https://github.com/luupeli/luupeli/blob/master/docs/images/ui_simulation.jpg)
 [Link to fullsize image](https://github.com/luupeli/luupeli/blob/master/docs/images/ui_simulation.jpg)
+
+## Choosing a database, from PostgreSQL to MongoDB
+
+The game was originally planned to feature a standard SQL database for the bones and images. The original database plan is described in more detail [here](https://github.com/luupeli/luupeli/wiki/Project-history-(May-2018):-A-plan-for-SQL-database).
