@@ -10,7 +10,7 @@ LUUPELI is a serious game which was developed from early May 2018 to late August
 
 ### About the development paradigm
 
-Luupeli was designed as a 1 200 total work hours project, with each team member being tasked to contribute a total of 200 hours. Scrum methodologies were employed, with 2 week sprints and rotating scrum master duties for each sprint. The team held group gatherings twice a week, with additional communication being done via Slack and with the virtual Product Backlog set up in Google Drive. A system of online daily scrums (Slack) was employed up until August, after which daily scrums were reserved for the two weekly group gatherings only. The team was very much committed to continuous integration, with long stretches of 'private' development work within non-master branches being frowned upon.
+Luupeli was commissioned as a 1 200 development hours project, with each team member being tasked to contribute a personal total of 200 hours. Scrum methodologies were employed, with 2 week sprints and rotating scrum master duties for each sprint. The team held group gatherings twice a week, with additional communication being done via Slack and with the virtual Product Backlog set up in Google Drive. A system of online daily scrums (Slack) was employed up until August, after which daily scrums were reserved for the two weekly group gatherings only. The team was very much committed to continuous integration, with long stretches of 'private' development work within non-master branches being frowned upon.
 
 ### About the team
 
