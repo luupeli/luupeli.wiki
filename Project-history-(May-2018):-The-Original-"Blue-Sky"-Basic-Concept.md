@@ -48,3 +48,4 @@ The game's visualization would be primarily be based in photography and anatomic
 On May 21st 2018 the devteam ran a whiteboard user interface simulation. While at that point we could only make educated guesses about the final scope of the game - and therefore the game's user interface needs - the simulation did end up having surprisingly noticeable influence on the final product.
 
 ![](https://github.com/luupeli/luupeli/blob/master/docs/images/ui_simulation.jpg)
+[Link to fullsize image](https://github.com/luupeli/luupeli/blob/master/docs/images/ui_simulation.jpg)
