@@ -59,6 +59,22 @@ The parser also tries to give some extra leeway with two part Latin names ('Fibu
 
 Generally speaking, the parser would be an area that could use additional development, as currently the correctness of the answer is measured in a rather strict and non-human language oriented way (each letter is valued the same, spaces are valued the same as letters, etc.)
 
+## Performance considerations (animation and sound)
+
+Some of the Luupeli's visual themes are quite cpu intensive. The most extreme example would be the 'Blood-Dragon' visual theme with it's pseudo-3D laser effects, which can't be really recommended for low-end computers or even mid-tier mobile devices. To compensate, some of the visual themes are actually doubled as separate 'heavy' and 'light' version. The 'light' version of Blood-Dragon features half as many animated background layers.
+
+Luupeli features Creative Commons licensed sound effects and music (as discovered from Freesound.org). Implementing sound turned out to be surprisingly challenging, as there were several issues of sound playback timing (sound vs animation) and mobile performance (iPhones don't like multi channel playback from browsers!) to solve.
+
+In the end, Luupeli's soundscape was slightly pared down in order to ensure best possible performance for various systems. For example, the get ready music jingle and a sound effect for a correct answer were both cut for performance reasons. The React-Sound library really seemed finicky to work with!
+
+## Responsiveness
+
+While the development team gives no guarantees as to Luupeli being playable on every possible screen-size and aspect ratio, great effort was put into making the game as responsive as the team's visual ambitions allowed.
+
+The game basically has two main game layouts: a horizontal (for desktop) and a vertical (for mobile). The horizontal layout should be considered as the main layout of the game, as some player-feedback is sadly lost on the vertical layout.
+
+Since the game features ten different visual layouts, some with monospace fonts, it's a given that some of the visual themes work better on smaller screens (and vertical layout) than others. As a known bug, some of the longest latin names will not fit a vertical layout, when playing on a monospace font visual theme (such as 'Fallout'). This is certainly an area, where further improvements could be done.
+
 ## The player ranks
 
 Internally the game features 21 tiers of player rankings. The player isn't directly shown the numerical tier he/she is in, rather than just the rank's name. The following table lists the ranks and their requirements:
