@@ -12,7 +12,7 @@ Documents of interest:
 - [The final game concept and key features](https://github.com/luupeli/luupeli/wiki/The-Luupeli-Game-Concept-&-Key-Features)
 - [The program logic in a nutshell](https://github.com/luupeli/luupeli/wiki/Program-logic-in-a-nutshell)
 - [The summary of sprint retrospectives](https://github.com/luupeli/luupeli/wiki/Sprint-retrospectives-summary)
-- STILL MISSING: installation instructions
+- [Installation instructions](https://github.com/luupeli/luupeli/wiki/Installation-instructions)
 - STILL MISSING: description of tech stack and tests
 
 
