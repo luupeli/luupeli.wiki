@@ -12,4 +12,5 @@
 
 ### [The program logic in a nutshell](https://github.com/luupeli/luupeli/wiki/Program-logic-in-a-nutshell)
 ### [Installation instructions](https://github.com/luupeli/luupeli/wiki/Installation-instructions)
-### STILL MISSING: description of tech stack and tests
+### [Testing](https://github.com/luupeli/luupeli/wiki/Testing)
+### STILL MISSING: description of tech stack
