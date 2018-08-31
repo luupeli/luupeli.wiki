@@ -16,6 +16,8 @@ Documents of interest:
 - [Testing](https://github.com/luupeli/luupeli/wiki/Testing)
 - STILL MISSING: description of tech stack
 
+Demo presentation
+- [Slides from 31-Aug-2018 presented at Faculty of Computer Science, University of Helsinki](https://docs.google.com/presentation/d/1KM55mybWX6Kvc9l4wOJiYRdYG7cqD0-X4VcanjF5XzI/edit?usp=sharing) (external link)
 
 ***
 
