@@ -11,5 +11,5 @@
 ## The code
 
 ### [The program logic in a nutshell](https://github.com/luupeli/luupeli/wiki/Program-logic-in-a-nutshell)
-### STILL MISSING: installation instructions
+### [Installation instructions](https://github.com/luupeli/luupeli/wiki/Installation-instructions)
 ### STILL MISSING: description of tech stack and tests
